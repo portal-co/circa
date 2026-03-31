@@ -10,3 +10,6 @@ pub trait AddCircuit: Circuit{
 pub trait MulCircuit: Circuit{
     fn mul(&mut self, a: Self::Wire, b: Self::Wire) -> Self::Wire;
 }
+pub trait OracleCircuit<T,O>: Circuit{
+    fn oracle(&mut self, input: T) -> O;
+}
